@@ -28,7 +28,7 @@ Eunoia – AI-Powered Wellness Platform
 🚀 Join Us in Building the Future of Mindfulness & AI!
 
 About the Project
-
+We will utilize Evoke Solution services to pay for and build Eunoia. 
 Eunoia is an AI-driven wellness platform designed to help people cultivate a healthier mind through intelligent insights and personalized recommendations. Our vision is to blend AI and behavioral science to create an interactive tool that enhances self-awareness and daily decision-making.
 
 What We Need
